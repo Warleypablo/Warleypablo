@@ -155,7 +155,7 @@ function synapse(t) {
     ['ZapSign', 'assinatura de contratos'],
   ]));
   b.push(arrow(t, MAIN + 3, by + bh / 2, SX - 4, by + bh / 2, true));
-  return svg(W, cy + ch + 2, 'Arquitetura do Synapse: aplicação web em React, assistentes de IA por MCP e sites com pixel próprio falam com uma API em Node.js e Express, sobre PostgreSQL com um schema por módulo e integrações com plataformas de mídia, ClickUp, Asaas, Google e Claude.', b.join('\n'), t);
+  return svg(W, cy + ch + 14, 'Arquitetura do Synapse: aplicação web em React, assistentes de IA por MCP e sites com pixel próprio falam com uma API em Node.js e Express, sobre PostgreSQL com um schema por módulo e integrações com plataformas de mídia, ClickUp, Asaas, Google e Claude.', b.join('\n'), t);
 }
 
 // Creator Academy ----------------------------------------------------------
@@ -203,7 +203,7 @@ function academy(t) {
     ['Synapse', 'venda entra no CRM da empresa'],
   ]));
   b.push(arrow(t, MAIN + 3, by + bh / 2, SX - 4, by + bh / 2, true));
-  return svg(W, cy + ch + 2, 'Arquitetura da Creator Academy: creators, marcas, compradores e equipe usam uma aplicação TanStack Start em Cloudflare Workers, com agente de atendimento, régua de cobrança e um Worker isolado para o campo do cartão, sobre Supabase e integrações com Asaas, Claude, Resend, WhatsApp, Meta e o Synapse.', b.join('\n'), t);
+  return svg(W, cy + ch + 14, 'Arquitetura da Creator Academy: creators, marcas, compradores e equipe usam uma aplicação TanStack Start em Cloudflare Workers, com agente de atendimento, régua de cobrança e um Worker isolado para o campo do cartão, sobre Supabase e integrações com Asaas, Claude, Resend, WhatsApp, Meta e o Synapse.', b.join('\n'), t);
 }
 
 // Córtex -------------------------------------------------------------------
@@ -245,7 +245,7 @@ function cortex(t) {
   const pw = 162, pg = 10.5;
   apps.forEach(([title, lines], i) => b.push(box(t, 14 + i * (pw + pg), cy + 34, pw, 66, title, lines)));
   b.push(arrow(t, W / 2, by + bh + 3, W / 2, cy - 4));
-  return svg(W, cy + ch + 2, 'Arquitetura do Córtex: dados do Conta Azul, ClickUp, Bitrix24, Inhire, Meta Ads e Google Ads são carregados em PostgreSQL, com um schema por fonte, um modelo do aplicativo e uma camada de views de leitura, e servem uma aplicação em React e Express com relatório mensal, financeiro, operação, comercial e painéis de diretoria.', b.join('\n'), t);
+  return svg(W, cy + ch + 14, 'Arquitetura do Córtex: dados do Conta Azul, ClickUp, Bitrix24, Inhire, Meta Ads e Google Ads são carregados em PostgreSQL, com um schema por fonte, um modelo do aplicativo e uma camada de views de leitura, e servem uma aplicação em React e Express com relatório mensal, financeiro, operação, comercial e painéis de diretoria.', b.join('\n'), t);
 }
 
 const FIGS = { header, synapse, 'creator-academy': academy, cortex };
