@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 294" width="840" height="294" role="img" aria-label="Warley: produto, dados e automação">
+  <style>
+    text { font-family: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Consolas, "Liberation Mono", monospace; font-size: 17px; }
+    .p { fill: #1a7f37; }
+    .c { fill: #1f2328; }
+    .o { fill: #59636e; }
+    .m { fill: #6e7781; font-size: 13px; }
+    .n { fill: #1f2328; font-size: 30px; font-weight: 700; }
+  </style>
+  <rect x="1" y="1" width="838" height="292" rx="10" fill="#ffffff" stroke="#d1d9e0" stroke-width="1.5"/>
+  <path d="M1 40 H839" stroke="#d1d9e0" stroke-width="1.5"/>
+  <circle cx="24" cy="21" r="6" fill="#c8d1da"/><circle cx="44" cy="21" r="6" fill="#c8d1da"/><circle cx="64" cy="21" r="6" fill="#c8d1da"/>
+  <text x="420" y="26" text-anchor="middle" class="m">warley: zsh</text>
+
+  <text x="28" y="76"><tspan class="p">~ %</tspan><tspan class="c"> whoami</tspan></text>
+  <text x="28" y="116" class="n">Warley</text>
+  <text x="28" y="142" class="o">produto, dados e automação na Turbo Partners</text>
+
+  <text x="28" y="180"><tspan class="p">~ %</tspan><tspan class="c"> cat foco.txt</tspan></text>
+  <text x="28" y="206" class="o">painéis de gestão · CRM · cobrança e checkout · agentes de IA</text>
+
+  <text x="28" y="244"><tspan class="p">~ %</tspan><tspan class="c"> gh pr list --state merged --search 2026 | wc -l</tspan></text>
+  <text x="28" y="270" class="o">900+</text>
+</svg>
