@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 178" width="880" height="178" role="img" aria-label="Warley Silva. Engenharia de software: produto, dados e IA aplicada à gestão. Mais de 900 pull requests mergeados em 2026, mais de 7.800 commits nos três produtos, 3 produtos em produção.">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc; }
+    .m { fill: #9198a1; }
+    .a { fill: #4493f8; }
+    .k { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 10.5px; letter-spacing: .08em; fill: #9198a1; }
+    .t { font-size: 13.5px; font-weight: 600; }
+    .s { font-size: 11.5px; fill: #9198a1; }
+    .c { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 11.5px; }
+    .i { font-size: 12.5px; }
+  </style>
+  <defs>
+    <marker id="ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 .8 L7 4 L0 7.2 Z" fill="#9198a1"/>
+    </marker>
+  </defs>
+  <rect x="0" y="6" width="4" height="62" rx="2" fill="#4493f8"/>
+  <text x="22" y="36" style="font-size:34px;font-weight:650;letter-spacing:-.02em">Warley Silva</text>
+  <text x="22" y="64" class="m" style="font-size:16.5px">Engenharia de software · produto, dados e IA aplicada à gestão</text>
+  <path d="M0 96.5 H880" stroke="#3d444d"/>
+  <text x="0" y="134" style="font-size:27px;font-weight:650;letter-spacing:-.01em">900+</text>
+  <text x="0" y="156" class="m" style="font-size:13px">pull requests mergeados em 2026</text>
+  <text x="293" y="134" style="font-size:27px;font-weight:650;letter-spacing:-.01em">7.800+</text>
+  <text x="293" y="156" class="m" style="font-size:13px">commits nos três produtos</text>
+  <text x="586" y="134" style="font-size:27px;font-weight:650;letter-spacing:-.01em">3</text>
+  <text x="586" y="156" class="m" style="font-size:13px">produtos em produção</text>
+  <path d="M0 176.5 H880" stroke="#3d444d"/>
+</svg>

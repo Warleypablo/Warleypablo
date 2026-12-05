@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 382" width="880" height="382" role="img" aria-label="Arquitetura do Synapse: aplicação web em React, assistentes de IA por MCP e sites com pixel próprio falam com uma API em Node.js e Express, sobre PostgreSQL com um schema por módulo e integrações com plataformas de mídia, ClickUp, Asaas, Google e Claude.">
+  <style>
+    text { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; fill: #f0f6fc; }
+    .m { fill: #9198a1; }
+    .a { fill: #4493f8; }
+    .k { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 10.5px; letter-spacing: .08em; fill: #9198a1; }
+    .t { font-size: 13.5px; font-weight: 600; }
+    .s { font-size: 11.5px; fill: #9198a1; }
+    .c { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; font-size: 11.5px; }
+    .i { font-size: 12.5px; }
+  </style>
+  <defs>
+    <marker id="ah" viewBox="0 0 8 8" refX="7" refY="4" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 .8 L7 4 L0 7.2 Z" fill="#9198a1"/>
+    </marker>
+  </defs>
+  <text x="0" y="12" class="k">QUEM USA</text>
+  <rect x="0.5" y="22.5" width="204" height="55" rx="6" fill="#0d1117" stroke="#3d444d"/>
+  <text x="102.5" y="48" class="t" text-anchor="middle">Aplicação web</text>
+  <text x="102.5" y="63.5" class="s" text-anchor="middle">React · 11 módulos</text>
+  <rect x="218" y="22.5" width="204" height="55" rx="6" fill="#0d1117" stroke="#3d444d"/>
+  <text x="320" y="48" class="t" text-anchor="middle">Assistentes de IA</text>
+  <text x="320" y="63.5" class="s" text-anchor="middle">Claude e ChatGPT, por MCP</text>
+  <rect x="435.5" y="22.5" width="204" height="55" rx="6" fill="#0d1117" stroke="#3d444d"/>
+  <text x="537.5" y="48" class="t" text-anchor="middle">Sites e landing pages</text>
+  <text x="537.5" y="63.5" class="s" text-anchor="middle">pixel próprio · formulários</text>
+  <rect x="0.5" y="112.5" width="639" height="121" rx="8" fill="#151b23" stroke="#3d444d"/>
+  <text x="14" y="133" class="k">API · NODE.JS + EXPRESS + TYPESCRIPT</text>
+  <rect x="14.5" y="148.5" width="144" height="69" rx="6" fill="#0d1117" stroke="#3d444d"/>
+  <text x="86.5" y="173.5" class="t" text-anchor="middle">REST</text>
+  <text x="86.5" y="189" class="s" text-anchor="middle">validação com Zod</text>
+  <text x="86.5" y="204.5" class="s" text-anchor="middle">login Google</text>
+  <rect x="170.1" y="148.5" width="144" height="69" rx="6" fill="#0d1117" stroke="#4493f8"/>
+  <text x="242.1" y="173.5" class="t" text-anchor="middle">Conector MCP</text>
+  <text x="242.1" y="189" class="s" text-anchor="middle">HTTP com OAuth</text>
+  <text x="242.1" y="204.5" class="s" text-anchor="middle">perfil pelo login</text>
+  <rect x="325.7" y="148.5" width="144" height="69" rx="6" fill="#0d1117" stroke="#3d444d"/>
+  <text x="397.7" y="173.5" class="t" text-anchor="middle">Rotinas agendadas</text>
+  <text x="397.7" y="189" class="s" text-anchor="middle">sincronização diária</text>
+  <text x="397.7" y="204.5" class="s" text-anchor="middle">uma execução por vez</text>
+  <rect x="481.29999999999995" y="148.5" width="144" height="69" rx="6" fill="#0d1117" stroke="#3d444d"/>
+  <text x="553.3" y="173.5" class="t" text-anchor="middle">Ingestão</text>
+  <text x="553.3" y="189" class="s" text-anchor="middle">eventos do pixel</text>
+  <text x="553.3" y="204.5" class="s" text-anchor="middle">webhooks e leads</text>
+  <path d="M102.5 81 L102.5 108" stroke="#9198a1" stroke-width="1.2" fill="none" marker-end="url(#ah)"/>
+  <path d="M320 81 L320 108" stroke="#9198a1" stroke-width="1.2" fill="none" marker-end="url(#ah)"/>
+  <path d="M537.5 81 L537.5 108" stroke="#9198a1" stroke-width="1.2" fill="none" marker-end="url(#ah)"/>
+  <rect x="0.5" y="268.5" width="639" height="111" rx="8" fill="#151b23" stroke="#3d444d"/>
+  <text x="14" y="289" class="k">POSTGRESQL · UM SCHEMA POR MÓDULO</text>
+  <rect x="14.5" y="304.5" width="52" height="23" rx="4" fill="#0d1117" stroke="#3d444d"/>
+  <text x="40.5" y="320" class="c" text-anchor="middle">core</text>
+  <rect x="76.2" y="304.5" width="52" height="23" rx="4" fill="#0d1117" stroke="#3d444d"/>
+  <text x="102.2" y="320" class="c" text-anchor="middle">crm</text>
+  <rect x="137.9" y="304.5" width="52" height="23" rx="4" fill="#0d1117" stroke="#3d444d"/>
+  <text x="163.9" y="320" class="c" text-anchor="middle">ops</text>
+  <rect x="199.60000000000002" y="304.5" width="52" height="23" rx="4" fill="#0d1117" stroke="#3d444d"/>
+  <text x="225.60000000000002" y="320" class="c" text-anchor="middle">fin</text>
+  <rect x="261.3" y="304.5" width="52" height="23" rx="4" fill="#0d1117" stroke="#3d444d"/>
+  <text x="287.3" y="320" class="c" text-anchor="middle">gg</text>
+  <rect x="323" y="304.5" width="52" height="23" rx="4" fill="#0d1117" stroke="#3d444d"/>
+  <text x="349" y="320" class="c" text-anchor="middle">growth</text>
+  <rect x="384.70000000000005" y="304.5" width="52" height="23" rx="4" fill="#0d1117" stroke="#3d444d"/>
+  <text x="410.70000000000005" y="320" class="c" text-anchor="middle">jur</text>
+  <rect x="446.40000000000003" y="304.5" width="52" height="23" rx="4" fill="#0d1117" stroke="#3d444d"/>
+  <text x="472.40000000000003" y="320" class="c" text-anchor="middle">infra</text>
+  <rect x="508.1" y="304.5" width="52" height="23" rx="4" fill="#0d1117" stroke="#3d444d"/>
+  <text x="534.1" y="320" class="c" text-anchor="middle">portal</text>
+  <rect x="569.8000000000001" y="304.5" width="52" height="23" rx="4" fill="#121d2f" stroke="#4493f8"/>
+  <text x="595.8000000000001" y="320" class="c" text-anchor="middle">mcp</text>
+  <text x="14" y="350" class="s">Papéis somente leitura por perfil do conector, com colunas de segredo fora do alcance.</text>
+  <text x="14" y="366" class="s">Migrações em SQL reaplicável, com registro do que entrou em cada banco.</text>
+  <path d="M320 237 L320 264" stroke="#9198a1" stroke-width="1.2" fill="none" marker-end="url(#ah)" marker-start="url(#ah)"/>
+  <rect x="664.5" y="22.5" width="215" height="357" rx="8" fill="#151b23" stroke="#3d444d"/>
+  <text x="678" y="43" class="k">INTEGRAÇÕES</text>
+  <text x="678" y="70" class="i">Meta, Google e TikTok Ads</text>
+  <text x="678" y="84.5" class="s">investimento e leads</text>
+  <text x="678" y="107" class="i">Instagram</text>
+  <text x="678" y="121.5" class="s">orgânico e conversas de DM</text>
+  <text x="678" y="144" class="i">ClickUp</text>
+  <text x="678" y="158.5" class="s">churn e operação</text>
+  <text x="678" y="181" class="i">Asaas</text>
+  <text x="678" y="195.5" class="s">cobrança e recebimentos</text>
+  <text x="678" y="218" class="i">Google Calendar e Meet</text>
+  <text x="678" y="232.5" class="s">reuniões e presença</text>
+  <text x="678" y="255" class="i">WhatsApp Cloud API</text>
+  <text x="678" y="269.5" class="s">mensagens e disparos</text>
+  <text x="678" y="292" class="i">Claude API</text>
+  <text x="678" y="306.5" class="s">resumo e extração de conversas</text>
+  <text x="678" y="329" class="i">ZapSign</text>
+  <text x="678" y="343.5" class="s">assinatura de contratos</text>
+  <path d="M643 173 L660 173" stroke="#9198a1" stroke-width="1.2" fill="none" marker-end="url(#ah)" marker-start="url(#ah)"/>
+</svg>
